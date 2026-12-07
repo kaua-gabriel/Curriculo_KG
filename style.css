@@ -381,69 +381,49 @@ a:hover {
 
 .cv-preview {
   display: flex;
-  gap: 1rem;
-
-  overflow-x: auto;
+  justify-content: center;
 
   padding:
     0.35rem
     0.15rem
     0.75rem;
-
-  scroll-behavior: smooth;
-  scroll-snap-type: x mandatory;
-}
-
-.cv-preview::-webkit-scrollbar {
-  height: 5px;
-}
-
-.cv-preview::-webkit-scrollbar-track {
-  background: rgba(255, 255, 255, 0.025);
-  border-radius: 10px;
-}
-
-.cv-preview::-webkit-scrollbar-thumb {
-  background: rgba(139, 92, 246, 0.35);
-  border-radius: 10px;
-}
-
-.cv-preview::-webkit-scrollbar-thumb:hover {
-  background: rgba(167, 139, 250, 0.55);
 }
 
 .cv-page {
   flex: 0 0 auto;
-
+  
   width: 270px;
   height: auto;
-
-  max-width: 80vw;
-
-  scroll-snap-align: start;
-
+  
+  max-width: 100%;
+  
   display: block;
-
+  
   background: #f3f1f7;
-
-  border: 1px solid rgba(167, 139, 250, 0.25);
+  
+  border: 2px solid rgba(167, 139, 250, 0.65);
   border-radius: 12px;
-
+  
   box-shadow:
-    0 12px 28px rgba(0, 0, 0, 0.40),
-    0 0 0 1px rgba(139, 92, 246, 0.04);
-
+    0 0 12px rgba(139, 92, 246, 0.45),
+    0 0 28px rgba(139, 92, 246, 0.20),
+    0 12px 28px rgba(0, 0, 0, 0.40);
+  
   transition:
     transform 0.3s ease,
-    box-shadow 0.3s ease;
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
 }
 
 .cv-page:hover {
   transform: translateY(-3px);
-
+  
+  border-color: rgba(167, 139, 250, 0.9);
+  
   box-shadow:
-    0 18px 35px rgba(0, 0, 0, 0.48),
-    0 0 20px rgba(139, 92, 246, 0.08);
+    0 0 18px rgba(139, 92, 246, 0.65),
+    0 0 40px rgba(139, 92, 246, 0.30),
+    0 18px 35px rgba(0, 0, 0, 0.48);
 }
 
 
